@@ -125,7 +125,7 @@ If you see:
 - Private or unlisted mods are not accessible using API keys alone, as they require OAuth-based authentication.
 - OAuth support is not currently implemented in ModioDirect. Future updates may add OAuth support if permitted by mod.io's policies.
 
-## On (bata)
+## soon
 - Windows standalone executable (.exe) – coming soon.
 
 ## Special Thanks
