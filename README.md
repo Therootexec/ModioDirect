@@ -127,6 +127,8 @@ If you see:
 
 ## soon
 - Windows standalone executable (.exe) – coming soon.
+<img width="872" height="534" alt="image" src="https://github.com/user-attachments/assets/b92803a0-1a43-4377-89d4-fe469d0d2b15" />
+
 
 ## Special Thanks
 Thanks to [@Diversion](https://github.com/diversionsec)
